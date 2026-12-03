@@ -1,0 +1,92 @@
+{
+  "protocol": {
+    "model": {
+      "key": "embeddinggemma2",
+      "hf_id": "google/embeddinggemma-2",
+      "revision": "f9972ac22e696a105c482202646979e33e4b5a1e",
+      "dtype": "bfloat16",
+      "config_kwargs": {
+        "vision_config": null,
+        "audio_config": null
+      }
+    },
+    "card": {
+      "max_length": 8192,
+      "query_template": "task: search result | query: {text}",
+      "doc_template": "title: {title} | text: {text}",
+      "empty_title": "none",
+      "chunk_overlap": 256
+    },
+    "dim": 768,
+    "versions": {
+      "torch": "2.15.0",
+      "torchvision": "0.29.2",
+      "sentence-transformers": "6.2.0",
+      "transformers": "5.22.1",
+      "numpy": "2.5.4",
+      "pillow": "13.0.0",
+      "huggingface-hub": "2.4.0",
+      "tokenizers": "0.23.3"
+    },
+    "dtype_store": "float32",
+    "normalized": true,
+    "code": {
+      "gemma_worker.py": "9003cf80b32d3ba07baeec2838ef4d5efcf0c6191e217a82c791600d011386dd",
+      "gemma_pipeline.py": "c9cd74a3f4548ae1ac3a902bb3c9e7a840f0e21d1ca378ed5ef05f3c6c8ce566",
+      "embed_store.py": "65022a28db57411be169c03ca21ba340455cb209526906c06a95382f37ca3ac6"
+    },
+    "window_policy": "bos-prefix-body-token-windows-eos-v1",
+    "tokenizer_sha256": "4d777ef5bdc1aa36227abdfb77c3e49e7b9c892d16e1b6bda41c393504828be4"
+  },
+  "sha256_docs": "3182dc12db4ea1a28b15fa0cea1347f9d85026d5d3ccfdf3b2855537ed48e425",
+  "sha256_queries": "18a1b39a6d237ff73cd14b6e9f64635a154bfd0529ff5c21b3c1d0fa471cefae",
+  "plan": "2a1b200c6e091284ece5260adc18604369319fee6ede9ccf082d2b7c42102095",
+  "scored_by": "max cosine over query/document windows with ties resolved in corpus order",
+  "ranking_code": {
+    "gemma.py": "84a381f91fcfa015eead3e27ea2ca4d0c3ba720c5667f03e1dc51883e5e1cc5d",
+    "gemma_store.py": "5fbac1ea5d6f9af86fbcc9b74e71b6b1170fcc9e64f937ec32ae2bf09c78849b",
+    "runs.py": "9773eb958c75b1b0ff2896d2165f9168ca07f196a50f90a7430bd3d78ba5d962"
+  },
+  "top_k": 131,
+  "shards": [
+    {
+      "kind": "docs",
+      "key": "9a016912ec67e00c4fadbaf5dcc99e0bd4b8cfd38205022666a66189d4212efa",
+      "sha256": "217c25ef8f4f5707f4cb829325e265e6b7f846b3678db5d2374da256a9c6ec93",
+      "tokens": 8191,
+      "pieces": 51
+    },
+    {
+      "kind": "docs",
+      "key": "5d3cb54a3ee76f6d12d980a34c485452b15beca82b58d65ab822b9ecf09414bd",
+      "sha256": "2cd78fb7e093c31648436c8c325be21cc3b78db35935daed25991b440f01bb5a",
+      "tokens": 8124,
+      "pieces": 45
+    },
+    {
+      "kind": "docs",
+      "key": "b5c34f8f32ee4232eca2bd0f55685dc8bcb69ef6ad8d3d3fcfa1f48306b40b63",
+      "sha256": "0c6f3d4c95d278f6831443210da78ed6f3d80899b2fbc68308c844a83686a540",
+      "tokens": 5018,
+      "pieces": 35
+    },
+    {
+      "kind": "queries",
+      "key": "2300b6333a3aa30e53d81578b905bfaea9da2e73da03a39ffc10971026f1f23d",
+      "sha256": "778af7d8e4ea584e4d47d0422cb227a8a17b45fd3e5ef6327061271423302c9f",
+      "tokens": 3930,
+      "pieces": 102
+    }
+  ],
+  "docs": {
+    "shards": 3,
+    "tokens": 21333,
+    "pieces": 131
+  },
+  "queries": {
+    "shards": 1,
+    "tokens": 3930,
+    "pieces": 102
+  },
+  "ranking_sha256": "570f2989e09d1a72c35f17dd45a3ecf26612fdedb95a6d29afb4211968dd2709"
+}

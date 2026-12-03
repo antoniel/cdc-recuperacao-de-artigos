@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv*/
+.env*
+.DS_Store
+/privado/
+/snapshots/
+/instancias.jsonl
+/instancias.tmp
+/dados/lei-8078.html
+/saida/
+*.xlsx

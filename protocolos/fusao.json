@@ -1,0 +1,27 @@
+{
+  "sha256_corpus": "9afd64b21801fbba267a5d023f1007aa7b221f8b41766ede538f85153f28d776",
+  "sha256_instancias": "125176a0e1253531cb9eeaa27f8735d29e3e0ef023d75d322a8681cdcdf6cf54",
+  "sha256_gemma": "570f2989e09d1a72c35f17dd45a3ecf26612fdedb95a6d29afb4211968dd2709",
+  "bm25": {
+    "method": "lucene",
+    "k1": 1.5,
+    "b": 0.75,
+    "top_k": 131
+  },
+  "minmax": {
+    "pesos": [
+      0.5,
+      0.5
+    ],
+    "constante": 0
+  },
+  "rrf": {
+    "k": 60,
+    "pesos": [
+      0.5,
+      0.5
+    ]
+  },
+  "desempate": "ordem do corpus",
+  "sha256_analise": "14d521daa8991a56692091a5c316a0d2cf9f77abe1920df751deb9a5c5d4dd52"
+}

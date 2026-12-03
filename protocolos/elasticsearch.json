@@ -1,0 +1,32 @@
+{
+  "execucao": "e313eebd11bea28e6b83b364415c63ae2b68155af19d5b60b4b7d7a1f53b9c7c",
+  "metodo": "ufba-artigos",
+  "parametros": {
+    "elasticsearch": "5.0.0",
+    "node": "v24.19.0",
+    "unidade": "artigo_camara",
+    "documentos": 131,
+    "sha256_textos_indexados": "dc60e29132df367004282e51ddcf749359d11b43058122e7caddd850ccb102f3",
+    "shards": 5,
+    "replicas": 0,
+    "hits": 10,
+    "sinonimos": "12 grupos locais"
+  },
+  "sha256_instancias": "125176a0e1253531cb9eeaa27f8735d29e3e0ef023d75d322a8681cdcdf6cf54",
+  "sha256_artigos": "9afd64b21801fbba267a5d023f1007aa7b221f8b41766ede538f85153f28d776",
+  "sha256_consultas": "15ec4f30313a805a3a6d0a4e25e556f51bf02e6bb687b8789978676afacd768a",
+  "sha256_codigo": {
+    "estudo.py": "8d3ddef88ff16479abf9805fb4b89ee00c63c96a2660a609613525df169769b7",
+    "executor.py": "fbfdfc8758b4324aa41c64c3b5ded96d3c46db237780aed5f2d92d9129de3c0d",
+    "experimento.py": "672a103c66d101448a63b2b8307bc6a4abdc5fdc2d205916f2a4840c57529e08",
+    "metrics.py": "8913dec590f37e4521ae6820475d4935bf0e289eaf3200b5b870302a481954b7",
+    "runs.py": "9773eb958c75b1b0ff2896d2165f9168ca07f196a50f90a7430bd3d78ba5d962",
+    "ufba.py": "c010035e7122c2b1687f14e9bbe6946a78588bd23c4de6a55cf310f4bae3e3b0",
+    "consulta-ufba.cjs": "c6e5d66b463fc73d8e8c59c83ae8e4b7bb902078d25ce6b4f7ce8c1ffe2cdb2e",
+    "lexico-ufba.cjs": "25c5952683838ec79fa9521be0ca69d80a67eeac8477e6c7343423ce6c395d02"
+  },
+  "pacotes": {
+    "numpy": "2.5.4"
+  },
+  "python": "3.12.13"
+}

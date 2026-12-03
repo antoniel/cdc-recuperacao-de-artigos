@@ -1,0 +1,59 @@
+{
+  "modelo": "Qwen/Qwen3-Reranker-4B",
+  "revisao": "22e683669bc0f0bd69640a1354a6d0aebcfeede5",
+  "instrucao": "Avalie se este artigo do CDC é relevante para orientar a situação descrita na pergunta.",
+  "template": "<Instruct>: Avalie se este artigo do CDC é relevante para orientar a situação descrita na pergunta.\n<Query>: {pergunta}\n<Document>: {artigo}",
+  "prefixo": "<|im_start|>system\nJudge whether the Document meets the requirements based on the Query and the Instruct provided. Note that the answer can only be \"yes\" or \"no\".<|im_end|>\n<|im_start|>user\n",
+  "sufixo": "<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "entradas": "Somente texto da pergunta e texto integral do artigo, com a numeração legal do corpus.",
+  "nota": "P(yes) = exp(log_softmax([logit_no, logit_yes])[1]) no último token; sem geração.",
+  "limite_tokens": 32768,
+  "truncamento": "Reserva prefixo e sufixo, trunca o corpo conjunto à direita, padding à esquerda.",
+  "lote": 8,
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "ordem_lotes": "Por consulta, (comprimento em caracteres do artigo, ID textual).",
+  "universo": [
+    102,
+    131
+  ],
+  "pares": 13362,
+  "candidatos": {
+    "rrf": "BM25 + Qwen3-Embedding-4B, k=60, pesos 1 e 1, empate por ID textual.",
+    "e5-100": "Somente as primeiras 100 posições do RRF.",
+    "e5-131": "Os 131 artigos do corpus."
+  },
+  "desempate": "P(yes) decrescente em precisão integral, seguido de posição no RRF integral (1–131).",
+  "metricas": [
+    "ndcg@10",
+    "hit@1",
+    "recall@1",
+    "recall@5",
+    "recall@10",
+    "mrr@10",
+    "map@10"
+  ],
+  "principal": "ndcg@10",
+  "avaliacao": "Média nas 98 rotuladas, 4 pendentes com rankings completos.",
+  "deltas": "Diferenças pareadas por pergunta; IC95% do nDCG por bootstrap pareado, 10.000 amostras, semente 42.",
+  "cobertura": "Pares relevantes presentes, consultas com algum/todos os positivos, e recall macro nos candidatos.",
+  "sha256_instancias": "125176a0e1253531cb9eeaa27f8735d29e3e0ef023d75d322a8681cdcdf6cf54",
+  "sha256_artigos": "9afd64b21801fbba267a5d023f1007aa7b221f8b41766ede538f85153f28d776",
+  "sha256_textos_consultas": "c04cb6d4c5d770cbd5b2b2c2d12642d810aa2b38ef4e6a32d796c9cb84eec287",
+  "sha256_textos_artigos": "dc60e29132df367004282e51ddcf749359d11b43058122e7caddd850ccb102f3",
+  "sha256_ranking_publicado": "5708a4b48eae945da5d9ab85080ec0a0bf7e724366e09d747a61ac675f2943eb",
+  "sha256_implementacao_jua": "d17ac3ba106ea3d4e2c4816aca9bb7d82d500ac54e201e67a90a325c1a953d66",
+  "sha256_pontuar": "1540f42204d9112652afb26f6064c6c3f5bec0f501248a4a4012d0d748add207",
+  "pacotes": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "huggingface-hub": "2.4.0",
+    "numpy": "2.5.4",
+    "sentence-transformers": "6.2.0",
+    "bm25s": "0.3.16"
+  },
+  "gpu": "NVIDIA H100",
+  "provedor": "Modal",
+  "volume": "jau",
+  "shard": "uma pergunta, 131 artigos"
+}

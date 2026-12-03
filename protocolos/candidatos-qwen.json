@@ -1,0 +1,45 @@
+{
+  "consultas_publicadas": 98,
+  "top_publicado": 100,
+  "sha256_reproducao_top100": "5708a4b48eae945da5d9ab85080ec0a0bf7e724366e09d747a61ac675f2943eb",
+  "hashes_fontes": {
+    "bm25": "783dc0f35aa2867d1c56fc6d3ae4468ddc961f61d71b3e92b4909bce1f8d2c00",
+    "dense-4b": "8e704d852178e651cc6f4cc1e0f4e12d32991379a11eb0530530ca9a567fa2bc",
+    "rrf-4b": "5708a4b48eae945da5d9ab85080ec0a0bf7e724366e09d747a61ac675f2943eb"
+  },
+  "medias_reproduzidas": {
+    "ndcg": 0.7405352136404076,
+    "mrr": 0.7039642047295108,
+    "map": 0.6910673793326855,
+    "recall": 0.8826530612244898
+  },
+  "consultas_adicionais": [
+    "ufba-a027891712a56aee",
+    "ufba-ca26e95051a06e66",
+    "ufba-324ab5c20dd470bb",
+    "ufba-c271790415b480fb"
+  ],
+  "parametros_bm25": {
+    "method": "lucene",
+    "k1": 1.5,
+    "b": 0.75,
+    "top_k": 1000
+  },
+  "parametros_densos": {
+    "repo": "Qwen/Qwen3-Embedding-4B",
+    "revision": "5cf2132abc99cad020ac570b19d031efec650f2b",
+    "device": "mps",
+    "dtype": "bfloat16",
+    "prompt": "Instruct: Given a Brazilian Portuguese legal search query, retrieve relevant Brazilian legal documents, jurisprudence, norms, legislation, or tax-law answers.\nQuery: ",
+    "max_length": 8192,
+    "overlap": 256,
+    "chunk_top": 5000,
+    "batch": 2,
+    "top_k": 1000
+  },
+  "sha256_arquivos": {
+    "rrf-131.run": "f6de81dee22212f81787f39cb8663b147532b650c462c6a834c732a05ce7bb8a",
+    "bm25-pendentes.run": "152a70b7d3e0bc92a14af6a78e07d8aaf811062532282cfbd22cb571547c61e1",
+    "dense-4b-pendentes.run": "66f278b6419eac7723a45b64dce3af8f14322c65bbe1171480b715cf4ab780f1"
+  }
+}

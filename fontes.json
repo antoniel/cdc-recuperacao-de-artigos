@@ -1,0 +1,34 @@
+{
+  "ufba": {
+    "direcao": "artigo_para_pergunta",
+    "voz": "autor_do_chatbot",
+    "tipo": "pergunta_chatbot",
+    "unidade": "pergunta de triagem",
+    "origem": "https://docs.google.com/spreadsheets/d/1-9T2tPv2RNw8g1AFuM-W0rrRyBMHw0snL80ajb6uttY/edit",
+    "ativa": true
+  },
+  "consumerbr": {
+    "direcao": "caso_para_artigo",
+    "voz": "consumidor",
+    "tipo": "relato_real",
+    "unidade": "reclamação anonimizada",
+    "origem": "https://zenodo.org/records/18022568",
+    "ativa": false
+  },
+  "legal_br_sft": {
+    "direcao": "artigo_para_pergunta",
+    "voz": "usuario_sintetico",
+    "tipo": "pergunta_sintetica",
+    "unidade": "mensagem de usuário",
+    "origem": "https://huggingface.co/datasets/celsowm/legal_br_sft/blob/d29092874619fed72c2561ff875189d33624d88b/juridico_sintetico.jsonl",
+    "ativa": false
+  },
+  "procon_mg": {
+    "direcao": "caso_para_artigo",
+    "voz": "autoridade",
+    "tipo": "resumo_de_conduta",
+    "unidade": "conduta descrita em decisão administrativa, resumida pela pesquisa",
+    "origem": "https://www.mpmg.mp.br/portal/menu/areas-de-atuacao/cidadania/consumidor/o-procon-mg/biblioteca-juridica/codigo-do-consumidor/decisoes-administrativas.shtml",
+    "ativa": false
+  }
+}
